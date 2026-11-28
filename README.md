@@ -90,10 +90,8 @@
 
 <div align="center">
 
-**[ZeronModz](https://github.com/ZeronModz)** · Based on [vitRemote](https://github.com/vitvu/vitRemote) by Vu Dinh Viet (MIT)
+<a href="https://github.com/vitvu/vitRemote"><img src="images/credit.svg" alt="ZeronModz — Based on vitRemote by Vu Dinh Viet (MIT)" width="100%" /></a>
 
-<img src="images/cute.svg" alt="" width="100%" />
-
-**Made with ♥ by ZeronModz**
+<img src="images/footer.svg" alt="Made with love by ZeronModz" width="100%" />
 
 </div>
