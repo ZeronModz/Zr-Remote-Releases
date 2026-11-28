@@ -1,5 +1,7 @@
 <img src="images/banner.svg" alt="Zr Remote — Official Releases" width="100%" />
 
+<img src="images/text.svg" alt="I am ZR REMOTE!" width="100%" />
+
 <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=6C5CE7&center=true&vCenter=true&width=600&lines=Control+your+phone+from+any+browser;Live+screen+%C2%B7+Touch+%C2%B7+Keyboard;Download+the+latest+APK+below" alt="Control your phone from any browser" />
@@ -12,9 +14,14 @@
 </div>
 
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; margin-top: 20px;">
-  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg" alt="Download APK" width="260" /></a>
-  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="images/releases.svg" alt="All Releases" width="260" /></a>
-  <a href="https://github.com/ZeronModz"><img src="images/github.svg" alt="ZeronModz" width="260" /></a>
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg" alt="Download APK" width="340" /></a>
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="images/releases.svg" alt="All Releases" width="340" /></a>
+  <a href="https://github.com/ZeronModz"><img src="images/github.svg" alt="ZeronModz" width="340" /></a>
+</div>
+
+<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; margin-top: 20px;">
+  <a href="./README.md"><img src="images/readme.svg" alt="English" width="200" /></a>
+  <a href="./README-BN.md"><img src="images/readme-bn.svg" alt="বাংলা" width="200" /></a>
 </div>
 
 ## 01 — Download
