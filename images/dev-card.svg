@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" width="400" height="170">
+  <rect x="2" y="2" width="396" height="166" rx="20" fill="#ffffff" stroke="#E9E7FF" stroke-width="2"/>
+  <circle cx="58" cy="85" r="42" fill="#6C5CE7"/>
+  <text x="58" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#ffffff">Z</text>
+  <text x="118" y="76" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#122A4A">ZeronModz</text>
+  <text x="118" y="108" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#8A94A6">Android developer</text>
+  <text x="118" y="136" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#8A94A6">github.com/ZeronModz</text>
+</svg>

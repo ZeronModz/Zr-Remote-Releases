@@ -1,6 +1,6 @@
-<div align="center">
+<img src="images/banner.svg" alt="Zr Remote — Official Releases" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C5CE7&height=220&section=header&text=Zr%20Remote&fontSize=60&fontColor=ffffff&desc=Official%20Releases&descSize=20&descAlignY=78&animation=fadeIn" alt="Zr Remote — Official Releases" />
+<div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=6C5CE7&center=true&vCenter=true&width=600&lines=Control+your+phone+from+any+browser;Live+screen+%C2%B7+Touch+%C2%B7+Keyboard;Download+the+latest+APK+below" alt="Control your phone from any browser" />
 
@@ -9,6 +9,12 @@
 <img src="https://img.shields.io/badge/License-MIT-6C5CE7?style=flat-square" alt="License: MIT" />
 <img src="https://img.shields.io/github/stars/ZeronModz/Zr-Remote-Releases?style=social&label=Star" alt="Star this repo" />
 
+</div>
+
+<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; margin-top: 20px;">
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg" alt="Download APK" width="260" /></a>
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="images/releases.svg" alt="All Releases" width="260" /></a>
+  <a href="https://github.com/ZeronModz"><img src="images/github.svg" alt="ZeronModz" width="260" /></a>
 </div>
 
 ## 01 — Download
@@ -45,7 +51,22 @@
 | ⌨️ Hardware keys | 📷 QR connect · PIN |
 | 🔒 Local Wi-Fi only | 🌙 Light & dark |
 
-## 04 — Install
+## 04 — The app
+
+<img src="images/about.svg" alt="Latest v1.9.4 · Android 7.0+ · 13 releases · Built with Kotlin" width="100%" />
+
+```kotlin
+val ZrRemote = App(
+    name = "Zr Remote",
+    version = "v1.9.4",
+    android = "7.0+",
+    language = "Kotlin",
+    connection = "Local Wi-Fi · QR + PIN",
+    account = "None needed"
+)
+```
+
+## 05 — Install
 
 <div align="center">
 
@@ -55,7 +76,7 @@
 
 > Android 7.0+ · No Play Store · No account · No internet needed
 
-## 05 — Versions
+## 06 — Versions
 
 | Version | Date | Note |
 | --- | --- | --- |
@@ -66,7 +87,7 @@
 | v1.9 | 2026-11-28 | Coffee-pin redesign · Dynamic Island |
 | v1.8 | 2026-11-28 | Dark-mode fix · First signed build |
 
-## 06 — Stats
+## 07 — Stats
 
 <div align="center">
 
@@ -76,7 +97,7 @@
 
 </div>
 
-## 07 — Stack
+## 08 — Stack
 
 <div align="center">
 
@@ -88,13 +109,28 @@
 
 </div>
 
-## 08 — About
+## 09 — About
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases" target="_blank">
+        <img src="images/app-card.svg" alt="Zr Remote — Latest v1.9.4" width="400" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/ZeronModz" target="_blank">
+        <img src="images/dev-card.svg" alt="ZeronModz — Android developer" width="400" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
 **[ZeronModz](https://github.com/ZeronModz)** · Based on [vitRemote](https://github.com/vitvu/vitRemote) by Vu Dinh Viet (MIT)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C5CE7&height=120&section=footer" alt="" />
+<img src="images/cute.svg" alt="" width="100%" />
 
 **Made with ♥ by ZeronModz**
 

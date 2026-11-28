@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140">
+  <path fill="#6C5CE7" opacity="0.9">
+    <animate attributeName="d" dur="18s" repeatCount="indefinite"
+      values="M0 90 Q 300 60 600 85 T 1200 80 L 1200 140 L 0 140 Z;M0 100 Q 300 75 600 95 T 1200 90 L 1200 140 L 0 140 Z;M0 90 Q 300 60 600 85 T 1200 80 L 1200 140 L 0 140 Z"/>
+  </path>
+  <rect x="566" y="18" width="68" height="110" rx="14" fill="none" stroke="#6C5CE7" stroke-width="5"/>
+  <rect x="574" y="30" width="52" height="76" rx="6" fill="#E9E7FF"/>
+  <circle cx="600" cy="116" r="3" fill="#6C5CE7"/>
+  <path d="M12 21s-8-5.5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 5.5-8 11-8 11z" transform="translate(500,30) scale(1.4)" fill="#FF6B81">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M12 21s-8-5.5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 5.5-8 11-8 11z" transform="translate(668,44) scale(1.1)" fill="#FF6B81">
+    <animate attributeName="opacity" values="1;0.4;1" dur="3s" begin="-1s" repeatCount="indefinite"/>
+  </path>
+</svg>
