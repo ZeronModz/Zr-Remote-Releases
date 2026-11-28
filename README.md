@@ -21,13 +21,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s01.svg" /><img src="images/s01.svg" alt="01 — Download" width="100%" /></picture>
 
+<a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download-card.svg" alt="Download the latest APK — v1.9.4, 28 Nov 2026, 1.4 MB, ZrRemote-v1.9.4.apk" width="100%" /></a>
+
 <div align="center">
 
-[![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-6C5CE7?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest)
-
-**v1.9.4** · 28 Nov 2026 · 1.4 MB
-
-`ZrRemote-v1.9.4.apk` · [All releases](https://github.com/ZeronModz/Zr-Remote-Releases/releases)
+[All releases →](https://github.com/ZeronModz/Zr-Remote-Releases/releases)
 
 </div>
 
@@ -47,11 +45,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s03.svg" /><img src="images/s03.svg" alt="03 — Features" width="100%" /></picture>
 
-| | |
-| --- | --- |
-| 📱 Live screen · 60 fps | 👆 Touch & keyboard |
-| ⌨️ Hardware keys | 📷 QR connect · PIN |
-| 🔒 Local Wi-Fi only | 🌙 Light & dark |
+<img src="images/features.svg" alt="Features — Live screen 60 fps, Touch and keyboard, Hardware keys, QR connect with 6-digit PIN, Local Wi-Fi only, Light and dark themes" width="100%" />
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s04.svg" /><img src="images/s04.svg" alt="04 — The app" width="100%" /></picture>
 
@@ -63,18 +57,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/install.svg" /><img src="images/install.svg" alt="Install in 5 steps — Download APK, open it, allow unknown apps, open Zr Remote, scan QR" width="100%" /></picture>
 
-> Android 7.0+ · No Play Store · No account · No internet needed
+<img src="images/install-note.svg" alt="Android 7.0+, no Play Store, no account, no internet needed" width="100%" />
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s06.svg" /><img src="images/s06.svg" alt="06 — Versions" width="100%" /></picture>
 
-| Version | Date | Note |
-| --- | --- | --- |
-| **v1.9.4** | 2026-11-28 | Web effects off · Share + Shortcuts fix |
-| v1.9.3 | 2026-11-28 | Spora dashboard redesign |
-| v1.9.2 | 2026-11-28 | Bottom navigation removed |
-| v1.9.1 | 2026-11-28 | Home type box · Sheet close · Toolbar |
-| v1.9 | 2026-11-28 | Coffee-pin redesign · Dynamic Island |
-| v1.8 | 2026-11-28 | Dark-mode fix · First signed build |
+<img src="images/versions.svg" alt="Versions — v1.9.4 Web effects off, v1.9.3 Spora dashboard redesign, v1.9.2 bottom navigation removed, v1.9.1 home type box, v1.9 coffee-pin redesign, v1.8 dark-mode fix and first signed build" width="100%" />
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s07.svg" /><img src="images/s07.svg" alt="07 — Stats" width="100%" /></picture>
 
