@@ -2,16 +2,9 @@
 
 <img src="images/text.svg" alt="I am ZR REMOTE!" width="100%" />
 
-<div align="center">
+<img src="images/tagline.svg" alt="Control your phone from any browser — download the latest APK below" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=6C5CE7&center=true&vCenter=true&width=600&lines=Control+your+phone+from+any+browser;Live+screen+%C2%B7+Touch+%C2%B7+Keyboard;Download+the+latest+APK+below" alt="Control your phone from any browser" />
-
-<img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0+" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/License-MIT-6C5CE7?style=flat-square" alt="License: MIT" />
-<img src="https://img.shields.io/github/stars/ZeronModz/Zr-Remote-Releases?style=social&label=Star" alt="Star this repo" />
-
-</div>
+<a href="https://github.com/ZeronModz/Zr-Remote-Releases"><img src="images/badges.svg" alt="Android 7.0+, Kotlin, License MIT, Star this repo" width="100%" /></a>
 
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 20px;">
   <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg?v=5" alt="Download APK" width="150" /></a>
@@ -33,13 +26,17 @@
 
 <div align="center">
 
-| App — Home | App — Permissions |
-| --- | --- |
-| <img src="screenshots/app-home.jpg" width="300" alt="Zr Remote home — QR code, connection link, PIN and stats" /> | <img src="screenshots/app-permissions.jpg" width="300" alt="Zr Remote permissions — Accessibility, Screen capture and Battery" /> |
+<img src="images/cap-home.svg" alt="App — Home" width="100%" />
+<img src="screenshots/app-home.jpg" width="400" alt="Zr Remote home — QR code, connection link, PIN and stats" />
 
-| App — Device | Web — Remote control |
-| --- | --- |
-| <img src="screenshots/app-device.jpg" width="300" alt="Zr Remote server and device info" /> | <img src="screenshots/web-ui.jpg" width="300" alt="Zr Remote web UI — live screen, type box and controls" /> |
+<img src="images/cap-permissions.svg" alt="App — Permissions" width="100%" />
+<img src="screenshots/app-permissions.jpg" width="400" alt="Zr Remote permissions — Accessibility, Screen capture and Battery" />
+
+<img src="images/cap-device.svg" alt="App — Device" width="100%" />
+<img src="screenshots/app-device.jpg" width="400" alt="Zr Remote server and device info" />
+
+<img src="images/cap-web.svg" alt="Web — Remote control" width="100%" />
+<img src="screenshots/web-ui.jpg" width="400" alt="Zr Remote web UI — live screen, type box and controls" />
 
 </div>
 
@@ -75,32 +72,21 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s08.svg" /><img src="images/s08.svg" alt="08 — Stack" width="100%" /></picture>
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-<img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" />
-<img src="https://img.shields.io/badge/Material_3-6C5CE7?style=flat-square&logo=materialdesign&logoColor=white" alt="Material 3" />
-<img src="https://img.shields.io/badge/WebSocket-000000?style=flat-square&logo=websocket&logoColor=white" alt="WebSocket" />
-
-</div>
+<img src="images/stack.svg" alt="Built with Kotlin, Android, Gradle, Material 3 and WebSocket" width="100%" />
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s09.svg" /><img src="images/s09.svg" alt="09 — About" width="100%" /></picture>
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases" target="_blank">
-        <img src="images/app-card.svg?v=4" alt="Zr Remote — Latest v1.9.4" width="400" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/ZeronModz" target="_blank">
-        <img src="images/dev-card.svg?v=4" alt="ZeronModz — Android developer" width="400" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases" target="_blank">
+  <img src="images/app-card.svg?v=4" alt="Zr Remote — Latest v1.9.4" width="400" />
+</a>
+
+<a href="https://github.com/ZeronModz" target="_blank">
+  <img src="images/dev-card.svg?v=4" alt="ZeronModz — Android developer" width="400" />
+</a>
+
+</div>
 
 <div align="center">
 
