@@ -9,34 +9,21 @@
 <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0+" />
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
 <img src="https://img.shields.io/badge/License-MIT-6C5CE7?style=flat-square" alt="License: MIT" />
-
-</div>
-
-> **Zr Remote** lets you control your Android phone from any browser on the same Wi-Fi — live screen, touch, keyboard, hardware keys and screenshots. This repository hosts **official APK releases only**. No source code lives here.
-
-<div align="center">
-
-[![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-6C5CE7?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest)
+<img src="https://img.shields.io/github/stars/ZeronModz/Zr-Remote-Releases?style=social&label=Star" alt="Star this repo" />
 
 </div>
 
 ## 01 — Download
 
-| | |
-| --- | --- |
-| **Latest** | [v1.9.4](https://github.com/ZeronModz/Zr-Remote-Releases/releases/tag/v1.9.4) — 28 Nov 2026 — `ZrRemote-v1.9.4.apk` (1.4 MB) |
-| **All versions** | [Releases](https://github.com/ZeronModz/Zr-Remote-Releases/releases) |
+<div align="center">
 
-## 02 — Features
+[![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-6C5CE7?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest)
 
-- 📱 **Live screen** — H.264 hardware video, up to 60 fps, adaptive quality
-- 👆 **Touch & keyboard** — tap, swipe, type and paste straight from the browser
-- ⌨️ **Hardware keys** — Back, Home, Recents, Volume, Power, screenshot
-- 📷 **QR connect** — scan the QR in the app, or open the URL + 6-digit PIN
-- 🔒 **Private by design** — works on your local Wi-Fi only, PIN-protected
-- 🌙 **Light & dark** — the app and the web UI both follow your theme
+**v1.9.4** · 28 Nov 2026 · `ZrRemote-v1.9.4.apk` · 1.4 MB · [All releases](https://github.com/ZeronModz/Zr-Remote-Releases/releases)
 
-## 03 — Screenshots
+</div>
+
+## 02 — Screenshots
 
 <div align="center">
 
@@ -50,35 +37,63 @@
 
 </div>
 
-## 04 — Install
-
-1. Download the latest APK from [Releases](https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest).
-2. Open the APK on your phone. If asked, allow **Install unknown apps** for your browser or file manager.
-3. Open **Zr Remote**, turn on **Accessibility** so the app can control the phone, and start the server.
-4. On another device (phone, tablet or PC) on the same Wi-Fi, scan the QR code — or open the `http://192.168.x.x:8080` address and enter the 6-digit PIN.
-
-> **Requirements:** Android 7.0 or newer. No Google Play, no account, no internet needed — everything stays on your local network.
-
-## 05 — Version history
-
-| Version | Date | What's new |
-| --- | --- | --- |
-| **v1.9.4** | 28 Nov 2026 | Web: all touch / click / selection effects off. App: Share button, Web shortcuts list and permission rows fixed |
-| v1.9.3 | 28 Nov 2026 | Spora dashboard redesign of the app (violet, clean cards) |
-| v1.9.2 | 28 Nov 2026 | Bottom navigation removed |
-| v1.9.1 | 28 Nov 2026 | Web polish — home type box, sheet close button, matching browser toolbar |
-| v1.9 | 28 Nov 2026 | Coffee-pin redesign, floating shortcut removed, Dynamic Island pill |
-| v1.8 | 28 Nov 2026 | Dark-mode fix, inline SVG web icons, first release-signed build |
-
-Older releases are listed under [Releases](https://github.com/ZeronModz/Zr-Remote-Releases/releases).
-
-## 06 — About
-
-- **Developer:** [ZeronModz](https://github.com/ZeronModz)
-- **Source code:** private — this repository hosts releases only.
-- **Based on:** [vitRemote](https://github.com/vitvu/vitRemote) by Vu Dinh Viet (MIT License).
+## 03 — Features
 
 <div align="center">
+
+| 📱 Live screen · 60 fps | 👆 Touch & keyboard | ⌨️ Hardware keys |
+| 📷 QR connect · PIN | 🔒 Local Wi-Fi only | 🌙 Light & dark |
+
+</div>
+
+## 04 — Install
+
+<div align="center">
+
+**Download APK** → **Open it** → **Allow Install unknown apps** → **Open Zr Remote** → **Scan QR**
+
+</div>
+
+> Android 7.0+ · No Play Store · No account · No internet needed
+
+## 05 — Versions
+
+| Version | Date | Note |
+| --- | --- | --- |
+| **v1.9.4** | 28 Nov 2026 | Web effects off · Share button · Shortcuts · Permission rows |
+| v1.9.3 | 28 Nov 2026 | Spora dashboard redesign |
+| v1.9.2 | 28 Nov 2026 | Bottom navigation removed |
+| v1.9.1 | 28 Nov 2026 | Web polish — home type box · sheet close · toolbar |
+| v1.9 | 28 Nov 2026 | Coffee-pin redesign · Dynamic Island |
+| v1.8 | 28 Nov 2026 | Dark-mode fix · First release-signed build |
+
+## 06 — Stats
+
+<div align="center">
+
+<a href="https://github.com/ZeronModz/Zr-Remote-Releases"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ZeronModz&repo=Zr-Remote-Releases" alt="Zr-Remote-Releases repo card" /></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ZeronModz&bg_color=00000000&color=ffffff&line=6C5CE7&point=ffffff&area=true&hide_border=true&custom_title=CONTRIBUTION" /><img src="https://github-readme-activity-graph.vercel.app/graph?username=ZeronModz&bg_color=00000000&color=000000&line=6C5CE7&point=000000&area=true&hide_border=true&custom_title=CONTRIBUTION" alt="Contribution activity" /></picture>
+
+</div>
+
+## 07 — Stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+<img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" />
+<img src="https://img.shields.io/badge/Material_3-6C5CE7?style=flat-square&logo=materialdesign&logoColor=white" alt="Material 3" />
+<img src="https://img.shields.io/badge/WebSocket-000000?style=flat-square&logo=websocket&logoColor=white" alt="WebSocket" />
+
+</div>
+
+## 08 — About
+
+<div align="center">
+
+**[ZeronModz](https://github.com/ZeronModz)** · Source code is private — releases only · Based on [vitRemote](https://github.com/vitvu/vitRemote) by Vu Dinh Viet (MIT)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6C5CE7&height=120&section=footer" alt="" />
 
