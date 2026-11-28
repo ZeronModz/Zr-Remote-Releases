@@ -13,10 +13,10 @@
 
 </div>
 
-<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; margin-top: 20px;">
-  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg?v=4" alt="Download APK" width="170" /></a>
-  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="images/releases.svg?v=4" alt="All Releases" width="170" /></a>
-  <a href="https://github.com/ZeronModz"><img src="images/github.svg?v=4" alt="ZeronModz" width="170" /></a>
+<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 20px;">
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg?v=5" alt="Download APK" width="150" /></a>
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="images/releases.svg?v=5" alt="All Releases" width="150" /></a>
+  <a href="https://github.com/ZeronModz"><img src="images/github.svg?v=5" alt="ZeronModz" width="150" /></a>
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s01.svg" /><img src="images/s01.svg" alt="01 — Download" width="100%" /></picture>
@@ -57,24 +57,11 @@
 
 <img src="images/about.svg?v=4" alt="Latest v1.9.4 · Android 7.0+ · 13 releases · Built with Kotlin" width="100%" />
 
-```kotlin
-val ZrRemote = App(
-    name = "Zr Remote",
-    version = "v1.9.4",
-    android = "7.0+",
-    language = "Kotlin",
-    connection = "Local Wi-Fi · QR + PIN",
-    account = "None needed"
-)
-```
+<img src="images/app-code.svg" alt="Zr Remote — name, version v1.9.4, Android 7.0+, Kotlin, Local Wi-Fi QR + PIN, no account needed" width="100%" />
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s05.svg" /><img src="images/s05.svg" alt="05 — Install" width="100%" /></picture>
 
-<div align="center">
-
-**Download APK** → **Open it** → **Allow Install unknown apps** → **Open Zr Remote** → **Scan QR**
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/install.svg" /><img src="images/install.svg" alt="Install in 5 steps — Download APK, open it, allow unknown apps, open Zr Remote, scan QR" width="100%" /></picture>
 
 > Android 7.0+ · No Play Store · No account · No internet needed
 
