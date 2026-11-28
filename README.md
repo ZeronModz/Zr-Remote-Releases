@@ -36,7 +36,21 @@
 - 🔒 **Private by design** — works on your local Wi-Fi only, PIN-protected
 - 🌙 **Light & dark** — the app and the web UI both follow your theme
 
-## 03 — Install
+## 03 — Screenshots
+
+<div align="center">
+
+| App — Home | App — Permissions |
+| --- | --- |
+| <img src="screenshots/app-home.jpg" width="300" alt="Zr Remote home — QR code, connection link, PIN and stats" /> | <img src="screenshots/app-permissions.jpg" width="300" alt="Zr Remote permissions — Accessibility, Screen capture and Battery" /> |
+
+| App — Device | Web — Remote control |
+| --- | --- |
+| <img src="screenshots/app-device.jpg" width="300" alt="Zr Remote server and device info" /> | <img src="screenshots/web-ui.jpg" width="300" alt="Zr Remote web UI — live screen, type box and controls" /> |
+
+</div>
+
+## 04 — Install
 
 1. Download the latest APK from [Releases](https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest).
 2. Open the APK on your phone. If asked, allow **Install unknown apps** for your browser or file manager.
@@ -45,7 +59,7 @@
 
 > **Requirements:** Android 7.0 or newer. No Google Play, no account, no internet needed — everything stays on your local network.
 
-## 04 — Version history
+## 05 — Version history
 
 | Version | Date | What's new |
 | --- | --- | --- |
@@ -58,7 +72,7 @@
 
 Older releases are listed under [Releases](https://github.com/ZeronModz/Zr-Remote-Releases/releases).
 
-## 05 — About
+## 06 — About
 
 - **Developer:** [ZeronModz](https://github.com/ZeronModz)
 - **Source code:** private — this repository hosts releases only.
