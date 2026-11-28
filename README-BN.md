@@ -1,4 +1,4 @@
-<img src="images/banner.svg" alt="Zr Remote — Official Releases" width="100%" />
+<img src="images/banner.svg?v=3" alt="Zr Remote — Official Releases" width="100%" />
 
 <img src="images/text.svg" alt="I am ZR REMOTE!" width="100%" />
 
@@ -14,9 +14,9 @@
 </div>
 
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; margin-top: 20px;">
-  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg" alt="Download APK" width="340" /></a>
-  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="images/releases.svg" alt="All Releases" width="340" /></a>
-  <a href="https://github.com/ZeronModz"><img src="images/github.svg" alt="ZeronModz" width="340" /></a>
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg?v=3" alt="Download APK" width="260" /></a>
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="images/releases.svg?v=3" alt="All Releases" width="260" /></a>
+  <a href="https://github.com/ZeronModz"><img src="images/github.svg?v=3" alt="ZeronModz" width="260" /></a>
 </div>
 
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; margin-top: 20px;">
@@ -24,7 +24,7 @@
   <a href="./README-BN.md"><img src="images/readme-bn.svg" alt="বাংলা" width="200" /></a>
 </div>
 
-## ০১ — ডাউনলোড
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s01.svg" /><img src="images/s01.svg" alt="01 — Download" width="100%" /></picture>
 
 <div align="center">
 
@@ -36,7 +36,7 @@
 
 </div>
 
-## ০২ — স্ক্রিনশট
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s02.svg" /><img src="images/s02.svg" alt="02 — Screenshots" width="100%" /></picture>
 
 <div align="center">
 
@@ -50,7 +50,7 @@
 
 </div>
 
-## ০৩ — ফিচার
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s03.svg" /><img src="images/s03.svg" alt="03 — Features" width="100%" /></picture>
 
 | | |
 | --- | --- |
@@ -58,9 +58,9 @@
 | ⌨️ হার্ডওয়্যার কি | 📷 QR কানেক্ট · PIN |
 | 🔒 শুধু লোকাল Wi-Fi | 🌙 লাইট ও ডার্ক |
 
-## ০৪ — অ্যাপটি
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s04.svg" /><img src="images/s04.svg" alt="04 — The app" width="100%" /></picture>
 
-<img src="images/about.svg" alt="Latest v1.9.4 · Android 7.0+ · 13 releases · Built with Kotlin" width="100%" />
+<img src="images/about.svg?v=3" alt="Latest v1.9.4 · Android 7.0+ · 13 releases · Built with Kotlin" width="100%" />
 
 ```kotlin
 val ZrRemote = App(
@@ -73,7 +73,7 @@ val ZrRemote = App(
 )
 ```
 
-## ০৫ — ইনস্টল
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s05.svg" /><img src="images/s05.svg" alt="05 — Install" width="100%" /></picture>
 
 <div align="center">
 
@@ -83,7 +83,7 @@ val ZrRemote = App(
 
 > Android 7.0+ · প্লে স্টোর লাগবে না · অ্যাকাউন্ট লাগবে না · ইন্টারনেট লাগবে না
 
-## ০৬ — ভার্সন
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s06.svg" /><img src="images/s06.svg" alt="06 — Versions" width="100%" /></picture>
 
 | ভার্সন | তারিখ | নোট |
 | --- | --- | --- |
@@ -94,17 +94,17 @@ val ZrRemote = App(
 | v1.9 | 2026-11-28 | Coffee-pin ডিজাইন · Dynamic Island |
 | v1.8 | 2026-11-28 | ডার্ক মোড ঠিক · প্রথম সাইন করা বিল্ড |
 
-## ০৭ — পরিসংখ্যান
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s07.svg" /><img src="images/s07.svg" alt="07 — Stats" width="100%" /></picture>
 
 <div align="center">
 
-<a href="https://github.com/ZeronModz/Zr-Remote-Releases"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ZeronModz&repo=Zr-Remote-Releases" alt="Zr-Remote-Releases repo card" /></a>
+<a href="https://github.com/ZeronModz/Zr-Remote-Releases"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=ZeronModz&repo=Zr-Remote-Releases&theme=dark" /><img src="https://github-readme-stats.vercel.app/api/pin/?username=ZeronModz&repo=Zr-Remote-Releases" alt="Zr-Remote-Releases repo card" /></picture></a>
 
-<a href="https://github.com/ZeronModz"><img src="https://github-readme-stats.vercel.app/api?username=ZeronModz&show_icons=true&theme=transparent&hide_border=true" alt="ZeronModz GitHub stats" /></a>
+<a href="https://github.com/ZeronModz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ZeronModz&show_icons=true&theme=dark&hide_border=true" /><img src="https://github-readme-stats.vercel.app/api?username=ZeronModz&show_icons=true&theme=transparent&hide_border=true" alt="ZeronModz GitHub stats" /></picture></a>
 
 </div>
 
-## ০৮ — স্ট্যাক
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s08.svg" /><img src="images/s08.svg" alt="08 — Stack" width="100%" /></picture>
 
 <div align="center">
 
@@ -116,18 +116,18 @@ val ZrRemote = App(
 
 </div>
 
-## ০৯ — সম্পর্কে
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s09.svg" /><img src="images/s09.svg" alt="09 — About" width="100%" /></picture>
 
 <table align="center">
   <tr>
     <td align="center">
       <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases" target="_blank">
-        <img src="images/app-card.svg" alt="Zr Remote — Latest v1.9.4" width="400" />
+        <img src="images/app-card.svg?v=3" alt="Zr Remote — Latest v1.9.4" width="400" />
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/ZeronModz" target="_blank">
-        <img src="images/dev-card.svg" alt="ZeronModz — Android developer" width="400" />
+        <img src="images/dev-card.svg?v=3" alt="ZeronModz — Android developer" width="400" />
       </a>
     </td>
   </tr>
