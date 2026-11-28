@@ -14,14 +14,9 @@
 </div>
 
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; margin-top: 20px;">
-  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg?v=3" alt="Download APK" width="260" /></a>
-  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="images/releases.svg?v=3" alt="All Releases" width="260" /></a>
-  <a href="https://github.com/ZeronModz"><img src="images/github.svg?v=3" alt="ZeronModz" width="260" /></a>
-</div>
-
-<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; margin-top: 20px;">
-  <a href="./README.md"><img src="images/readme.svg" alt="English" width="200" /></a>
-  <a href="./README-BN.md"><img src="images/readme-bn.svg" alt="বাংলা" width="200" /></a>
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download.svg?v=4" alt="Download APK" width="170" /></a>
+  <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="images/releases.svg?v=4" alt="All Releases" width="170" /></a>
+  <a href="https://github.com/ZeronModz"><img src="images/github.svg?v=4" alt="ZeronModz" width="170" /></a>
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s01.svg" /><img src="images/s01.svg" alt="01 — Download" width="100%" /></picture>
@@ -60,7 +55,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s04.svg" /><img src="images/s04.svg" alt="04 — The app" width="100%" /></picture>
 
-<img src="images/about.svg?v=3" alt="Latest v1.9.4 · Android 7.0+ · 13 releases · Built with Kotlin" width="100%" />
+<img src="images/about.svg?v=4" alt="Latest v1.9.4 · Android 7.0+ · 13 releases · Built with Kotlin" width="100%" />
 
 ```kotlin
 val ZrRemote = App(
@@ -122,12 +117,12 @@ val ZrRemote = App(
   <tr>
     <td align="center">
       <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases" target="_blank">
-        <img src="images/app-card.svg?v=3" alt="Zr Remote — Latest v1.9.4" width="400" />
+        <img src="images/app-card.svg?v=4" alt="Zr Remote — Latest v1.9.4" width="400" />
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/ZeronModz" target="_blank">
-        <img src="images/dev-card.svg?v=3" alt="ZeronModz — Android developer" width="400" />
+        <img src="images/dev-card.svg?v=4" alt="ZeronModz — Android developer" width="400" />
       </a>
     </td>
   </tr>
