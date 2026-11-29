@@ -14,7 +14,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s01.svg" /><img src="images/s01.svg" alt="01 — Download" width="100%" /></picture>
 
-<a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download-card.svg?v=10" alt="Download the latest APK — v1.16, 29 Nov 2026, 10.7 MB, ZrRemote-v1.16.apk" width="100%" /></a>
+<a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="images/download-card.svg?v=12" alt="Download the latest APK — v1.18, 30 Nov 2026, 15.5 MB, ZrRemote-v1.18.apk" width="100%" /></a>
 
 <div align="center">
 
@@ -49,9 +49,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s04.svg" /><img src="images/s04.svg" alt="04 — The app" width="100%" /></picture>
 
-<img src="images/about.svg?v=10" alt="Latest v1.16 · Android 7.0+ · 17 releases · Built with Kotlin" width="100%" />
+<img src="images/about.svg?v=12" alt="Latest v1.18 · Android 7.0+ · 19 releases · Built with Kotlin" width="100%" />
 
-<img src="images/app-code.svg?v=10" alt="Zr Remote — name, version v1.16, Android 7.0+, Kotlin, Any network QR + PIN, no account needed" width="100%" />
+<img src="images/app-code.svg?v=12" alt="Zr Remote — name, version v1.18, Android 7.0+, Kotlin, Any network QR + PIN, no account needed" width="100%" />
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s05.svg" /><img src="images/s05.svg" alt="05 — Install" width="100%" /></picture>
 
@@ -61,7 +61,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s06.svg" /><img src="images/s06.svg" alt="06 — Versions" width="100%" /></picture>
 
-<img src="images/versions.svg?v=10" alt="Versions — v1.16 On-demand screen share, animated redesign, v1.15 Permanent crash fix, full redesign, designer QR, v1.14 Stable tunnel link, devzeron.xyz, v1.13 Crash fix, full redesign, no shadows, v1.12 Crash fix, screen share always on, clay design, v1.10 Cloudflare Tunnel, v1.9.4 Web effects off, v1.9.3 Spora dashboard redesign, v1.9.2 bottom navigation removed" width="100%" />
+<img src="images/versions.svg?v=12" alt="Versions — v1.18 ADB wireless remote, QR + code pairing, v1.17 Screen share from background, parked state on web, v1.16 On-demand screen share, animated redesign, v1.15 Permanent crash fix, full redesign, designer QR, v1.14 Stable tunnel link, devzeron.xyz, v1.13 Crash fix, full redesign, no shadows, v1.12 Crash fix, screen share always on, clay design, v1.10 Cloudflare Tunnel, v1.9.4 Web effects off, v1.9.3 Spora dashboard redesign, v1.9.2 bottom navigation removed" width="100%" />
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/dark/s07.svg" /><img src="images/s07.svg" alt="07 — Stats" width="100%" /></picture>
 
@@ -82,7 +82,7 @@
 <div align="center">
 
 <a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases" target="_blank">
-  <img src="images/app-card.svg?v=10" alt="Zr Remote — Latest v1.16" width="400" />
+  <img src="images/app-card.svg?v=12" alt="Zr Remote — Latest v1.18" width="400" />
 </a>
 
 <a href="https://github.com/ZeronModz" target="_blank">
