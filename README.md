@@ -18,6 +18,9 @@
 
 <div align="center">
 
+<a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/ZeronModz/Zr-Remote-Releases?style=flat-square&label=Latest%20Release&color=6C5CE7" alt="Latest release" /></a>
+<a href="https://github.com/ZeronModz/Zr-Remote-Releases/releases"><img src="https://img.shields.io/github/downloads/ZeronModz/Zr-Remote-Releases/total?style=flat-square&label=Downloads&color=6C5CE7" alt="Total downloads" /></a>
+
 [All releases →](https://github.com/ZeronModz/Zr-Remote-Releases/releases)
 
 </div>
