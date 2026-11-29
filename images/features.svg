@@ -34,8 +34,8 @@
     <rect x="340" y="190" width="320" height="160" rx="18" fill="#F2F0FF"/>
     <circle cx="500" cy="242" r="32" fill="#E9E7FF"/>
     <g transform="translate(500,242)"><path d="M-12,2 A17,17 0 0,1 12,2" fill="none" stroke="#6C5CE7" stroke-width="2.5" stroke-linecap="round"/><path d="M-8,8 A11,11 0 0,1 8,8" fill="none" stroke="#6C5CE7" stroke-width="2.5" stroke-linecap="round"/><path d="M-4,14 A6,6 0 0,1 4,14" fill="none" stroke="#6C5CE7" stroke-width="2.5" stroke-linecap="round"/><circle cx="0" cy="19" r="2.5" fill="#6C5CE7"/></g>
-    <text x="500" y="298" text-anchor="middle" style="font-family:'Press Start 2P', monospace;font-size:16px;fill:#122A4A;">LOCAL WI-FI</text>
-    <text x="500" y="324" text-anchor="middle" style="font-family:Arial, sans-serif;font-size:16px;fill:#5A6478">No account needed</text>
+    <text x="500" y="298" text-anchor="middle" style="font-family:'Press Start 2P', monospace;font-size:16px;fill:#122A4A;">ANY NETWORK</text>
+    <text x="500" y="324" text-anchor="middle" style="font-family:Arial, sans-serif;font-size:16px;fill:#5A6478">Cloudflare Tunnel</text>
   </g>
   <g class="rise" style="animation-delay:0.5s">
     <rect x="670" y="190" width="320" height="160" rx="18" fill="#F2F0FF"/>
