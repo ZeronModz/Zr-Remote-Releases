@@ -16,7 +16,7 @@
   <g class="rise" style="animation-delay:0.0s">
     <rect x="10" y="20" width="280" height="110" rx="18" fill="#E9E7FF"/>
     <text x="150" y="62" text-anchor="middle" style="font-family:'Press Start 2P', monospace;font-size:16px;fill:#6C5CE7;letter-spacing:2px;">LATEST</text>
-    <text x="150" y="104" text-anchor="middle" style="font-family:'Press Start 2P', monospace;font-size:26px;fill:#122A4A;">V1.18</text>
+    <text x="150" y="104" text-anchor="middle" style="font-family:'Press Start 2P', monospace;font-size:26px;fill:#122A4A;">V1.19</text>
   </g>
   <g class="rise" style="animation-delay:0.15s">
     <rect x="307" y="20" width="280" height="110" rx="18" fill="#E9E7FF"/>
@@ -26,7 +26,7 @@
   <g class="rise" style="animation-delay:0.3s">
     <rect x="604" y="20" width="280" height="110" rx="18" fill="#E9E7FF"/>
     <text x="744" y="62" text-anchor="middle" style="font-family:'Press Start 2P', monospace;font-size:16px;fill:#6C5CE7;letter-spacing:2px;">RELEASES</text>
-    <text x="744" y="104" text-anchor="middle" style="font-family:'Press Start 2P', monospace;font-size:26px;fill:#122A4A;">19</text>
+    <text x="744" y="104" text-anchor="middle" style="font-family:'Press Start 2P', monospace;font-size:26px;fill:#122A4A;">20</text>
   </g>
   <g class="rise" style="animation-delay:0.44999999999999996s">
     <rect x="901" y="20" width="280" height="110" rx="18" fill="#E9E7FF"/>
